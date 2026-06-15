@@ -1,0 +1,176 @@
+*{
+  color: rgb(241, 224, 202) ;
+  font-family:monospace;
+  
+}
+/*footer to change at the end*/
+footer{
+    position: absolute;
+    top: 2250px;
+    width:100%
+}
+body{
+    background-color: rgb(22, 16, 50) ;
+}
+hr{
+    border-color: rgb(77, 63, 141);
+}
+#item{
+    color: rgb(241, 224, 202);
+    text-decoration: none;
+    align-self: center;
+}
+#container{
+    height: 40px;
+    width: 300px;
+    position: absolute;
+    top: 0;
+    right: 0%;
+    display: flex;
+    justify-content:space-evenly;
+    /* align-items: center; */
+}
+#home{
+    text-decoration: none;
+    position: absolute;
+    left: 50px;
+}
+
+#navbar{
+    height:40px;
+    width:100%;
+    position: absolute;
+    top: 0;
+    left :0;
+    color: antiquewhite;
+    background-color: black;  
+    font-size: 0.8125rem;
+    display: flex;
+    align-items: center;
+}
+#intro{
+    font-size: small;
+    color: rgb(241, 224, 202);
+    position: relative;
+    left: 50px;
+    top:100px;
+    height: 200px;
+    width: 400px;
+    display:flexbox;
+}
+#scroll{
+    position: absolute;
+    bottom: 75px;
+    justify-self: center;
+}
+h1{
+    font-size: xxx-large;
+    color:rgb(250, 255, 129) ;
+}
+button{
+    font-size: smaller;
+    height: 35px;
+    width: 120px;
+    margin: 20px 0 20px 0;
+    border: none;
+    color: #000;
+    background-color:rgb(250, 255, 129) ;
+}
+#cc{
+    background-color:rgb(22, 16, 50) ;
+    border: none;
+    height: 25px;
+}
+.About{
+    position: absolute;
+    top: 450px;
+}
+#about{
+    h5{
+     text-decoration: none;
+     position: relative;
+     left : 2px;
+     color:rgb(250, 255, 129)  ;
+    }
+    #badge{
+        font-size: 60px;
+        text-align : center;
+        color: rgb(250, 255, 129);  
+        border: 2px rgb(77, 63, 141) solid;
+        height: 90px;
+        width: 90px;
+        background-color: rgb(46, 37, 84);
+    }
+    h4{
+       font-size: larger;
+    }
+    p{
+        color:rgb(175, 168, 205) ;
+    }
+    #Location{
+        display: inline;
+        height: 25px;
+        width: 150px;
+        background-color: rgb(46, 37, 84);
+        border:2px rgb(77, 63, 141) solid ;
+        border-radius: 10%;
+    }
+    #Colledge{
+        display: inline;
+        height: 25px;
+        width: 150px;
+        background-color: rgb(46, 37, 84);
+        border:2px rgb(77, 63, 141) solid ;
+        border-radius: 10%;
+    }
+    #BatchYear{
+        display: inline;
+        height: 25px;
+        width: 150px;
+        background-color: rgb(46, 37, 84);
+        border:2px rgb(77, 63, 141) solid ;
+        border-radius: 10%;
+    }
+}
+.Skills{
+    position: absolute;
+    top: 825px;
+}
+#skills{
+    h5{
+        color: rgb(250, 255, 129);  
+    }
+    ul{
+      
+    }
+}
+.Projects{
+    position: absolute;
+    top: 1200px;
+}
+#projects{
+    h5{
+        color: rgb(250, 255, 129);  
+    }
+    div{
+        display: block;
+        height: 200px;
+        width: 200px;
+        background-color: rgb(46, 37, 84);
+        border: 1px rgb(77, 63, 141) solid;
+    }
+}
+.Contact_Me{
+    position: absolute;
+    top: 1900px;
+}
+#contactMe{
+    h5{
+        color: rgb(250, 255, 129);  
+    }
+    div{
+        height: 200px;
+        width: 200px;
+        background-color: rgb(46, 37, 84);
+    }
+}
